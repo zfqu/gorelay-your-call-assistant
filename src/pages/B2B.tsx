@@ -106,7 +106,7 @@ const B2B = () => {
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
               The AI-Native Revenue OS Built for{" "}
-              <span className="gradient-text">B2B Tech, Agencies &amp; Services</span>
+              <span className="gradient-text">B2B companies (industrial, tech startups &amp; services)</span>
             </h1>
             <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto mb-10">
               Automate account discovery and qualification, decision-maker enrichment, and personalized email copy into an owned pipeline - SDRs review and approve directly inside Slack.

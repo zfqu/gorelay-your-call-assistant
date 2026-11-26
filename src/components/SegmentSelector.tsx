@@ -18,7 +18,7 @@ const paths = [
     to: "/local",
   },
   {
-    badge: "For B2B Tech, Agencies & B2B Services",
+    badge: "For B2B companies (industrial, tech startups & services)",
     kicker: "B2B GTM OS",
     title: "Composable GTM Engine",
     description:
