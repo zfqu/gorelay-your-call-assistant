@@ -19,7 +19,7 @@ const navLinks = [
   { href: "/blog", label: "Blog" },
   { href: "/pricing", label: "Pricing" },
   { href: "/local#faq", label: "FAQ" },
-  { href: "/about", label: "About" },
+  // { href: "/about", label: "About" }, // hidden from top nav for now; page stays live at /about
 ];
 
 
